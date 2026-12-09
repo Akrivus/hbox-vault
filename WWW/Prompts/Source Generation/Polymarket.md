@@ -1,0 +1,1 @@
+Prices are timestamped market-implied expectations, not facts, polls, or endorsements. Respect the exact resolution rules. Do not invent news, reasons for price movements, or changes absent from this snapshot.
